@@ -1,5 +1,5 @@
 # Welcome to the Comprehensive Hartwell Omics Catalog
-### powered by St. Jude Children's Research Hospital
+### powered by (St. Jude Children's Research Hospital)[https://www.stjude.org/]
 
 ![Frame 19 (2)](https://github.com/user-attachments/assets/faef77ae-7966-4947-8c63-ae467d1f315b)
 
@@ -13,7 +13,7 @@ This catalog is created to provide an interoperable integration between St. Jude
 * Biorepository
 * SJUID
 
-The LabKey database is the LIMs for the Hartwell patient tumor samples that this application is using to query.  
+The LabKey is the LIMs database for the Hartwell patient tumor samples that of which this application is using to query.  
 
 
 
