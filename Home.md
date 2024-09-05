@@ -10,13 +10,13 @@ Our mission is to empower researchers by providing a comprehensive catalogue to 
 
 
 ## Data Resources
-* SRM
+* SRM (Shared Resource Management)
 * Hartwell
 * CompBio
 * Biorepository
 * SJUID
 
-The LabKey is the LIMs database for the Hartwell patient tumor samples that of which this application is using to query.  
+LabKey is the LIMS data warehouse for Hartwell sequencing of patient tumor samples utilized in CHROMIC.  
 
 
 
