@@ -19,5 +19,7 @@ Our mission is to empower researchers by providing a comprehensive catalogue to 
 LabKey is the LIMS data warehouse for Hartwell sequencing of patient tumor samples utilized in CHROMIC.  
 
 
+As-of-date, here is a summary of samples sequenced by Hartwell Sequencing Center from 2020-2024 based on assay type.
 
+![SampleCount](https://github.com/user-attachments/assets/627f3876-d1ff-4bac-b9f0-0aa09abf6e1f)
 
