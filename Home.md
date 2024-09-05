@@ -1,5 +1,5 @@
 # Welcome to the Comprehensive Hartwell Omics Catalog
-### powered by (St. Jude Children's Research Hospital)[https://www.stjude.org/]
+### powered by [St. Jude Children's Research Hospital](https://www.stjude.org/)
 
 ![Frame 19 (2)](https://github.com/user-attachments/assets/faef77ae-7966-4947-8c63-ae467d1f315b)
 
