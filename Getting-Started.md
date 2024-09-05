@@ -7,8 +7,8 @@ For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.o
 ### Advanced searching
 Want to filter more? Employ the filters described below to narrow your query. 
 
-|---------|---------|
 | Filter Type | Definition |
+|:-- | -- |
 | SRM | The Sharing Resource Management (SRM) number |
 | SRMSample# | Integer string provided by SRM upon request |
 | SampleName | Free text field |
