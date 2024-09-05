@@ -1,11 +1,19 @@
 # Getting Started
-Explore our catalog at [chromic.stjude.org](chromic.stjude.org).
+Explore the catalog [chromic.stjude.org](chromic.stjude.org) now! 
 
-Start exploring the interface by searching sample SJUID, subject SJUID, TB number, or assay.
-<img width="1778" alt="Screenshot 2024-09-05 at 11 31 10 AM" src="https://github.com/user-attachments/assets/a0321bed-ee60-4002-b01c-d42fa6371d24">
+Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, or assay. All assays and the total number run by Hartwell is shown. 
 
-_**Need to search bulk samples? Try out the bulk upload!**_
-For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
+(https://github.com/user-attachments/files/16897558/data_template.xlsx)
+<img width="1778" alt="Screenshot 2024-09-05 at 11 31 10 AM" src="https://github.com/user-attachments/assets/a0321bed-ee60-4002-b01c-d42fa6371d24"> 
+
+[!IMPORTANT] 
+
+* If you don't know your UIDs or TB number then you can search by assay by selecting one or many of the choices provided. 
+* 1000 samples (comma separated) is supported. For a bulk uploading, please download this template. [data_template.xlsx]
+* For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
+
+Once you have filtered by UIDs, TB number and/or assay, you can look at the DATA VIEW to filter further. 
+
 
 ### Definitions
 Want to filter more? Employ the filters described below in our bulk upload to narrow your query. 
@@ -32,7 +40,7 @@ Want to filter more? Employ the filters described below in our bulk upload to na
 | PIlastName | PI last name of the request |
 | PIemail | PI email of the request |
 
-For a bulk uploading, please download this template. [data_template.xlsx](https://github.com/user-attachments/files/16897558/data_template.xlsx)
+
 
 
 
