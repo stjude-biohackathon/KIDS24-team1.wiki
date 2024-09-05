@@ -13,7 +13,8 @@ Start exploring the interface by simply searching sample SJUID, subject SJUID, T
 [data_template.xlsx](https://github.com/user-attachments/files/16900239/data_template.xlsx)
 > * For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
 
-Once you have filtered by UIDs, CompBioID, TB number and/or assay, you can look at the DATA VIEW to filter further. 
+
+Once you have filtered by UIDs, CompBioID, TB number and/or assay, you can look at the <img width="162" alt="Screenshot 2024-09-05 at 4 10 44 PM" src="https://github.com/user-attachments/assets/8e4b72ed-cb79-4b60-9535-017b6f575f45"> to filter further. 
 
 
 ### Definitions
