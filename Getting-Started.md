@@ -30,7 +30,6 @@ Want to filter more? Employ the filters described below in our bulk upload to na
 | PIfirstName | PI first name for the request |
 | PIlastName | PI last name of the request |
 | PIemail | PI email of the request |
-|---------| -------|
 
 For a bulk uploading, please download this template. 
 
