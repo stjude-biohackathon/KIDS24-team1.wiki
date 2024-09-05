@@ -32,9 +32,7 @@ Want to filter more? Employ the filters described below in our bulk upload to na
 | PIlastName | PI last name of the request |
 | PIemail | PI email of the request |
 
-For a bulk uploading, please download this template. 
-
-[data_template.xlsx](https://github.com/user-attachments/files/16897558/data_template.xlsx)
+For a bulk uploading, please download this template. [data_template.xlsx](https://github.com/user-attachments/files/16897558/data_template.xlsx)
 
 
 
