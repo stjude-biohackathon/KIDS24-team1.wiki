@@ -31,7 +31,7 @@ Want to filter more? Employ the filters described below in our bulk upload to na
 | PIemail | PI email of the request |
 |---------| -------|
 
-For a template, please download this copy. 
+For a bulk uploading, please download this template. 
 
 [data_template.xlsx](https://github.com/user-attachments/files/16897558/data_template.xlsx)
 
