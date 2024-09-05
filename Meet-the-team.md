@@ -1,6 +1,6 @@
 CHROMIC was created during the 2024 BioHackathon event.
 
-_(From left to right)_
+_(pictured from left to right)_
 * **Alexander Ault**, Sr Software Engineer, _Pathology_
 * **John Koch**, Sr Software Engineer, _Pathology_
 * **Daniel Darnell**, Sr Bioinformatics Analyst, _Hartwell Center_
