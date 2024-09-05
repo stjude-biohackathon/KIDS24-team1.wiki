@@ -4,6 +4,7 @@ Explore our catalog at [chromic.stjude.org](chromic.stjude.org).
 Start exploring the interface by searching sample SJUID, subject SJUID, TB number, or assay.
 <img width="1778" alt="Screenshot 2024-09-05 at 11 31 10 AM" src="https://github.com/user-attachments/assets/a0321bed-ee60-4002-b01c-d42fa6371d24">
 
+_**Need to search bulk samples? Try out the bulk upload!**_
 For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
 
 ### Definitions
