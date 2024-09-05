@@ -1,7 +1,7 @@
 # Getting Started
-Explore the catalog [chromic.stjude.org](chromic.stjude.org) now! 
+Explore the [CHROMIC](chromic.stjude.org) catalog now! 
 
-Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, CompBio ID or assay. All assays and the total number run by Hartwell is shown. 
+Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, CompBio ID or assay. 
 
 <img width="1778" alt="Screenshot 2024-09-05 at 11 31 10 AM" src="https://github.com/user-attachments/assets/a0321bed-ee60-4002-b01c-d42fa6371d24"> 
 
