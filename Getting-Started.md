@@ -1,11 +1,12 @@
 # Getting Started
-Explore our web application with our friendly user interface at [chromic.stjude.org](chromic.stjude.org).
-Start searching the catalog by sample SJUID, subject SJUID, or TB number.
+Explore our catalog at [chromic.stjude.org](chromic.stjude.org).
+Start searching by sample SJUID, subject SJUID, TB number, or assay.
+<img width="1778" alt="Screenshot 2024-09-05 at 11 31 10 AM" src="https://github.com/user-attachments/assets/a0321bed-ee60-4002-b01c-d42fa6371d24">
 
 For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
 
-### Advanced searching
-Want to filter more? Employ the filters described below to narrow your query. 
+### Definitions
+Want to filter more? Employ the filters described below in our bulk upload to narrow your query. 
 
 | Filter Type | Definition |
 |:-- | -- |
