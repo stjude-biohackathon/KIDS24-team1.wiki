@@ -13,7 +13,7 @@ This catalog is created to provide an interoperable integration between St. Jude
 * Biorepository
 * SJUID
 
-
+The LabKey database is the LIMs for the Hartwell patient tumor samples that this application is using to query.  
 
 
 
