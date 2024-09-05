@@ -4,7 +4,7 @@ _(pictured from left to right)_
 * **Alexander Ault**, Sr Software Engineer, _Pathology_
 * **John Koch**, Sr Software Engineer, _Pathology_
 * **Daniel Darnell**, Sr Bioinformatics Analyst, _Hartwell Center_
-* **Antonia Chroni**, Sr Bioinformatics Research Scientist, _Developmental Biology_
+* **Antonia Chroni**, Sr Bioinformatics Research Scientist, _Developmental Neurobiology_
 * **Stephanie Sandor**, Group Product Manager, _Computational Biology_
 * **Louis El Khoury**, Sr Bioinformatics Research Scientist, _Pathology_
 
