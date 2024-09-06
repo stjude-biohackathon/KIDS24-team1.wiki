@@ -13,11 +13,10 @@ Our mission is to empower researchers by providing a comprehensive catalogue to 
 
 
 ## Data Resources
-* SRM (Shared Resource Management)
-* Hartwell Center for Biotechnology
-* CompBio
+* Hartwell/SRM (Shared Resource Management)
 * Biorepository
 * SJUID
+* CompBio
 
 LabKey is the data warehouse for Hartwell sequencing metadata utilized in CHROMIC.  
 
