@@ -5,6 +5,6 @@ The current exploratory data analysis module can be expanded by investigating sa
 
 This will facilitate collaboration across departments at St. Jude, expedite discoveries, and find cures for children with cancer and other catastrophic diseases.
 
-[Report-sample-distribution-analysis-2024-09-05.pdf](https://github.com/user-attachments/files/16910341/Report-sample-distribution-analysis-2024-09-05.pdf)
+[Report-sample-distribution-analysis-2024-09-05.pdf](https://github.com/stjude-biohackathon/KIDS24-team1/blob/main/analyses/data-exploratory-analysis/plots/Report-data-exploratory-analysis-2024-09-06.html)
 
 <img width="1329" alt="report-screenshot-v2" src="https://github.com/user-attachments/assets/63d5bbe0-294f-40a8-9ef6-279a5696678f">
