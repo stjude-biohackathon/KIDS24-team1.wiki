@@ -57,9 +57,9 @@ As of date, they have generated ~2.6 PB of data depicted below.
 ![SampleCount2](https://github.com/user-attachments/assets/96dde8b0-eb40-44a8-9e32-bc52f3ae3926)
 
 Duplicate requests:
-637 matching SJUID sequenced 2x
-14 matching SJUID sequenced 3x
-4 matching SJUID sequenced 4x
+* 637 matching SJUID sequenced 2x
+* 14 matching SJUID sequenced 3x
+* 4 matching SJUID sequenced 4x
 
 ​
 
