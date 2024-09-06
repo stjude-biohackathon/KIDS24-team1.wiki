@@ -45,7 +45,24 @@ For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.o
 | PIlastName | PI last name of the request |
 | PIemail | PI email of the request |
 
+# Hartwell
+Hartwell Center for Biotechnology ​provides state-of-the-art biomedical ​discovery tools driving new discoveries​.
 
+​Services include​:
+*  Sanger Sequencing​
+*  NGS​
+*  STR Profiling​
+*  Microarray Assays​
+
+As of date, they have generated ~2.6 PB of data depicted below. 
+![SampleCount2](https://github.com/user-attachments/assets/96dde8b0-eb40-44a8-9e32-bc52f3ae3926)
+
+Duplicate requests:
+637 matching SJUID sequenced 2x
+14 matching SJUID sequenced 3x
+4 matching SJUID sequenced 4x
+
+​
 
 
 
