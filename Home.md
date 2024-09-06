@@ -19,8 +19,7 @@ Our mission is to empower researchers by providing a comprehensive catalogue to 
 * Biorepository
 * SJUID
 
-LabKey is the LIMS data warehouse for Hartwell sequencing of patient tumor samples utilized in CHROMIC.  
-
+LabKey is the data warehouse for Hartwell sequencing metadata utilized in CHROMIC.  
 
 To date, here is a summary of samples sequenced by Hartwell Sequencing Center from 2020-2024 based on assay type.
 
