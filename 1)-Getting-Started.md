@@ -1,5 +1,5 @@
 # Getting Started
-Explore the [CHROMIC](chromic.stjude.org) catalog now! 
+Explore the [CHROMIC](https://chromic.stjude.org) catalog now! 
 
 Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, CompBio ID or assay. 
 
