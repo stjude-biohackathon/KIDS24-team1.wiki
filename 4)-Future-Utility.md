@@ -12,4 +12,4 @@ Samples can be requested for downstream analysis by CAB.
 PIs can opt to publicly share their SRM. This will allow users to search this catalog and reach out to those collaborators for that dataset.
 
 ## New SRM
-Samples not found in the catalog? No problem, with bulk upload you can automatically request a new SRM request. 
+Samples not found in the catalog? No problem, with bulk upload you can automatically request new sequencing in SRM. 
