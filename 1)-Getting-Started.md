@@ -6,20 +6,22 @@ Start exploring the interface by simply searching sample SJUID, subject SJUID, T
 <img width="1676" alt="Screenshot 2024-09-06 at 10 52 43 AM" src="https://github.com/user-attachments/assets/6a088d31-bc16-4516-9c57-3840f043d1bc">
 
 
-> **NOTES**
-> * If you don't know your UIDs or TB number then you can search by assay by selecting one or many of the choices provided. 
-> * 1000 samples (comma separated) is supported. For a bulk uploading, please download this template.
+Once you have filtered by UIDs, CompBioID, TB number and/or assay, you can look at the assays that were run for those samples and filter down further. If you do not know your UIDs, TB number, or CompBioID, then you can search by assay by selecting one or many of the choices provided to see all available data for those assay(s). 
+
+Have more than 1 sample to search? Try out the `Bulk Upload`. 
+
+When you are ready to query the search, click <img width="162" alt="Screenshot 2024-09-05 at 4 10 44 PM" src="https://github.com/user-attachments/assets/8e4b72ed-cb79-4b60-9535-017b6f575f45"> to view your dataset. 
+
+This `Data View` will pre-populate based on your search query or from you bulk upload sheet. You do not need the headers for this upload to work, just ensure your IDs are accurate. 
+
+For a bulk uploading, you can download this template.
 [data_template.xlsx](https://github.com/user-attachments/files/16900239/data_template.xlsx)
-> * For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
 
+For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
 
-Once you have filtered by UIDs, CompBioID, TB number and/or assay, you can look at the <img width="162" alt="Screenshot 2024-09-05 at 4 10 44 PM" src="https://github.com/user-attachments/assets/8e4b72ed-cb79-4b60-9535-017b6f575f45"> to filter further. 
+### Metadata Definitions
 
-
-### Definitions
-Want to filter more? Employ the filters described below in our bulk upload to narrow your query. 
-
-| Filter Type | Definition |
+| Metadata Type | Definition |
 |:-- | -- |
 | SRM | The Sharing Resource Management (SRM) number |
 | SRMSample# | Integer string provided by SRM upon request |
