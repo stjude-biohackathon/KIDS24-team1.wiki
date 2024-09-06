@@ -51,6 +51,7 @@ Hartwell Center for Biotechnology ​provides state-of-the-art biomedical ​dis
 *  Sanger Sequencing​
 *  NGS​
 *  STR Profiling​
+*  Mapping and Methylation
 *  Microarray Assays​
 
 As of date, they have generated ~2.6 PB of data depicted below. 
