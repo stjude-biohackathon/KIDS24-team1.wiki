@@ -5,7 +5,8 @@ The current exploratory data analysis module can be expanded by investigating sa
 
 This will facilitate collaboration across departments at St Jude, expedite discoveries, and find cures for children with cancer and other catastrophic diseases.
 
-<img width="1228" alt="Screenshot 2024-09-05 at 11 51 07 AM" src="https://github.com/user-attachments/assets/9a73fa27-b346-4498-9eaf-62d4f5b0721a">
+<img width="1578" alt="report-screenshot" src="https://github.com/user-attachments/assets/dcbaa12d-c5d5-4f05-a8b8-485112e51120">
+
 
 
 
