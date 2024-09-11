@@ -1,9 +1,7 @@
 # Getting Started
 Explore the [CHROMIC](https://chromic.stjude.org) catalog now! 
 
-<img width="1676" alt="Screenshot 2024-09-06 at 10 52 43 AM" src="https://github.com/user-attachments/assets/55b3aae5-ea86-45b9-a1c7-0625afa650d9">
-
-
+<img width="1784" alt="Screenshot 2024-09-11 at 2 57 10 PM" src="https://github.com/user-attachments/assets/01ad5ccd-49f4-4c18-9007-2433d5ca8ae2">
 
 Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, CompBio ID or assay. 
 
