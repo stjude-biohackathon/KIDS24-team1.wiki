@@ -3,8 +3,6 @@ Explore the [CHROMIC](https://chromic.stjude.org) catalog now!
 
 Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, CompBio ID or assay. 
 
-<img width="1470" alt="CHROMIC" src="https://github.com/user-attachments/assets/cf0c089c-0253-4ea9-b731-11edf15799a7">
-
 Once you have filtered by UIDs, CompBioID, and/or TB number, the assays (and totals) will dynamically update to show what assays were run for that sample set. Here, you can select the assays of interest to further refine your query.  
 
 If you do not know your UIDs, TB number, or CompBioID, then you can select by assay type by selecting one or many of the choices provided in the interface.
@@ -13,12 +11,12 @@ Have more than 1 sample to search? Try out the `Bulk Upload` feature.
 
 When you are ready to query the search, click <img width="162" alt="Screenshot 2024-09-05 at 4 10 44 PM" src="https://github.com/user-attachments/assets/8e4b72ed-cb79-4b60-9535-017b6f575f45"> to view your dataset. 
 
-This `Data View` will populate based on your search query or from you bulk upload sheet. You do not need the headers for this upload to work, just ensure your IDs are accurate. 
+This `Data View` will populate based on your search query or from you bulk upload sheet. You do not need the headers for this upload to work, just ensure your IDs are accurate, otherwise they will not return in the interface. 
 
-For a bulk uploading, you can download this template.
+For bulk uploading, you can download this template.
 [data_template.xlsx](https://github.com/user-attachments/files/16900239/data_template.xlsx)
 
-For more details about UIDs go to [https://uid.stjude.org/](https://uid.stjude.org/). 
+For more details about UIDs see [https://uid.stjude.org/](https://uid.stjude.org/). 
 
 ### Metadata Definitions
 
@@ -53,6 +51,7 @@ Hartwell Center for Biotechnology ​provides state-of-the-art biomedical ​dis
 *  STR Profiling​
 *  Mapping and Methylation
 *  Microarray Assays​
+*  ... **and many more**
 
 As of date, they have generated ~2.6 PB of data depicted below. 
 ![SampleCount2](https://github.com/user-attachments/assets/96dde8b0-eb40-44a8-9e32-bc52f3ae3926)
