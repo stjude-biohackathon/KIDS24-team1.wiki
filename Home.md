@@ -9,7 +9,7 @@ powered by [St. Jude Children's Research Hospital](https://www.stjude.org/)
 ## Overview
 This catalog is created to provide an interoperable integration between St. Jude data resources. 
 
-Our mission is to empower researchers by providing a comprehensive catalogue to easily query the existence of omics data for samples of interest. By streamlining access to existing omics data, we aim to promote efficient use of resources, reduce redundancy, and foster collaborative scientific discovery. Through better data stewardship, we help accelerate breakthroughs while minimizing unnecessary duplication of efforts.
+Our mission is to empower researchers by providing a comprehensive catalog to easily query the existence of omics data for samples of interest. By streamlining access to existing omics data, we aim to promote efficient use of resources, reduce redundancy, and foster collaborative scientific discovery. Through better data stewardship, we help accelerate breakthroughs while minimizing unnecessary duplication of efforts.
 
 
 ## Data Resources
