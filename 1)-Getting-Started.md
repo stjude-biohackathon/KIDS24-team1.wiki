@@ -1,6 +1,10 @@
 # Getting Started
 Explore the [CHROMIC](https://chromic.stjude.org) catalog now! 
 
+<img width="1676" alt="Screenshot 2024-09-06 at 10 52 43 AM" src="https://github.com/user-attachments/assets/55b3aae5-ea86-45b9-a1c7-0625afa650d9">
+
+
+
 Start exploring the interface by simply searching sample SJUID, subject SJUID, TB number, CompBio ID or assay. 
 
 Once you have filtered by UIDs, CompBioID, and/or TB number, the assays (and totals) will dynamically update to show what assays were run for that sample set. Here, you can select the assays of interest to further refine your query.  
