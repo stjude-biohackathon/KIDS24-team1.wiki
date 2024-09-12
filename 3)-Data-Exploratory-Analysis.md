@@ -9,6 +9,5 @@ This will facilitate collaboration across departments at St. Jude, expedite disc
 
 [Report-data-exploratory-analysis-longitudinal.pdf](https://github.com/stjude-biohackathon/KIDS24-team1/blob/main/analyses/data-exploratory-analysis/plots/Report-data-exploratory-analysis-longitudinal-2024-09-11.pdf)
 
-<img width="1306" alt="report-screenshot" src="https://github.com/user-attachments/assets/17ca141c-4dc9-4aa6-99cc-8f8b1d1078bc">
-
+<img width="1263" alt="Screenshot 2024-09-12 at 5 55 47 PM" src="https://github.com/user-attachments/assets/c3dfe8fc-ab24-48df-b12e-18861590975d">
 
