@@ -15,7 +15,7 @@ This web application is a growing project. Here are some known efforts to expand
 2. SJC request​ - Samples found in St. Jude Cloud, Genomics Platform can be linked out and automatically aggregated to request data access.​
 3. Collaborator request button​ - PIs can opt-in to internally share their SRM. This will allow users to search this catalog and reach out to 
    those collaborators for that dataset.​
-4. Create a new SRM​ request for a sample not found by the APIs
-5. Comma separated search in the UI (with no max)​
-6. Fuzzy global search​
-7. Full export​
+4. Create a new SRM​ request for a sample not found by the APIs.
+5. Comma separated search in the UI (with no max)​.
+6. Fuzzy global search​.
+7. Full export​.
