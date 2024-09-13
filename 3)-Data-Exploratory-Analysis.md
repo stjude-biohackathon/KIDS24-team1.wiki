@@ -1,5 +1,5 @@
 # Overview
-We provide an automated module that allows for exploratory analysis of data availability in terms of samples and assays in the Comprehensive Omics Catalogue for Hartwell. This notebook aims to showcase: (1) which samples have already been sequenced by Hartwell and (2) what omics data are available per sample.
+We provide an [automated module](https://svltrshinybio.stjude.org/chromic/) that allows for exploratory analysis of data availability in terms of samples and assays in the Comprehensive Omics Catalogue for Hartwell. This notebook aims to showcase: (1) which samples have already been sequenced by Hartwell and (2) what omics data are available per sample.
 
 The current exploratory data analysis module can be used to investigate samples across various disease stages. Moreover, if other metadata are available, e.g.,  `treatment`, this will build large, longitudinal cohorts with multi-omic sequencing data. Such an analysis permits consideration of samples according to the condition(s) of the experiment and research aims. In addition, it can be used to refine research questions and/or generate new ones.
 
